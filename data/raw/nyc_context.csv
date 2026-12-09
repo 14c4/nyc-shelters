@@ -1,0 +1,4 @@
+fact,label,value,as_of,source,url
+entered_since_2022,Asylum seekers who entered NYC shelters since spring 2022,239200.0,2025-09-28,"NYC Comptroller, Asylum Seeker Census",https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census
+peak_census,Asylum seekers in city-funded shelters at the peak,70000.0,2024-01,"NYC Comptroller, Asylum Seeker Census",https://comptroller.nyc.gov/services/for-the-public/accounting-for-asylum-seeker-services/asylum-seeker-census
+family_share,Share of asylum seekers in shelter who were in families with children,0.77,2023-10,"City Limits, citing the city Asylum Seekers Report",https://citylimits.org/tracking-nycs-record-high-homeless-shelter-population/
